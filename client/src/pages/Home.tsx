@@ -7,6 +7,7 @@ import doctorsImg from "@/assets/images/doctors.jpg";
 import ambulanceImg from "@/assets/images/ambulance.jpg";
 import equipmentImg from "@/assets/images/equipment.jpg";
 import careImg from "@/assets/images/care.jpg";
+import hospitalBuildingImg from "@assets/Screenshot_2026-03-10_003511_1773083197153.png";
 
 export default function Home() {
   return (
@@ -90,25 +91,6 @@ export default function Home() {
         <section id="about" className="py-16 md:py-24 bg-muted/30">
           <div className="container mx-auto px-4 md:px-6">
             <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-              <div className="relative">
-                <div className="aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden rounded-tr-[4rem] rounded-bl-[4rem] shadow-2xl relative z-10 border-8 border-background">
-                  <img src={doctorsImg} alt="Our Team of Doctors" className="w-full h-full object-cover" />
-                </div>
-                {/* Decorative blob */}
-                <div className="absolute -bottom-6 -left-6 w-48 h-48 bg-primary/20 rounded-full blur-3xl -z-10" />
-                <div className="absolute -top-6 -right-6 w-48 h-48 bg-secondary/20 rounded-full blur-3xl -z-10" />
-                
-                {/* Floating badge */}
-                <div className="absolute bottom-12 -right-6 md:-right-12 bg-background p-4 rounded-xl shadow-xl border z-20 flex items-center gap-4 animate-in slide-in-from-bottom-8 duration-700 fade-in">
-                  <div className="h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-                    <HeartPulse className="h-6 w-6" />
-                  </div>
-                  <div>
-                    <p className="text-sm font-semibold">Quality Healthcare</p>
-                    <p className="text-xs text-muted-foreground">Comprehensive & Personalized</p>
-                  </div>
-                </div>
-              </div>
               <div className="space-y-6">
                 <div className="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold bg-secondary/10 text-secondary border-transparent">
                   About Eesha Hospitals
@@ -134,6 +116,25 @@ export default function Home() {
                     </li>
                   ))}
                 </ul>
+              </div>
+              <div className="relative">
+                <div className="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl relative z-10 border-8 border-background">
+                  <img src={hospitalBuildingImg} alt="Eesha Hospital Building" className="w-full h-full object-cover" />
+                </div>
+                {/* Decorative blob */}
+                <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-primary/20 rounded-full blur-3xl -z-10" />
+                <div className="absolute -top-6 -left-6 w-48 h-48 bg-secondary/20 rounded-full blur-3xl -z-10" />
+                
+                {/* Floating badge */}
+                <div className="absolute bottom-12 -left-6 md:-left-12 bg-background p-4 rounded-xl shadow-xl border z-20 flex items-center gap-4 animate-in slide-in-from-bottom-8 duration-700 fade-in">
+                  <div className="h-12 w-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                    <MapPin className="h-6 w-6" />
+                  </div>
+                  <div>
+                    <p className="text-sm font-semibold">Vikarabad Landmark</p>
+                    <p className="text-xs text-muted-foreground">Premier Healthcare Facility</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
